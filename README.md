@@ -1,7 +1,3 @@
-
-
-*Junior QA analyst. I find what breaks, write it down so it can be reproduced, and automate the checks I would otherwise repeat.*
-
 ## About
 
 I'm a junior QA analyst. I test software for a living and automate whatever I have to do twice. I like suites that run offline, fail for a real reason and explain themselves, and tools small enough that a teammate picks them up in a minute.
