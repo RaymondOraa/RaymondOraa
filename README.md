@@ -43,5 +43,3 @@ Also: axe-core accessibility checks, page objects, fake backends for safe end-to
 - Every bug report comes with steps to reproduce it.
 
 ---
-
-<sub>Most of my repos are all rights reserved unless a license file says otherwise.</sub>
